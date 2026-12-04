@@ -7,10 +7,10 @@ Se comparan máscaras cartesianas fijas y variables en el tiempo mediante recons
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/constanzamontti/IBM2101-MRI/blob/entrega-final/main.ipynb)
 
-**Repositorio público:** (https://github.com/constanzamontti/IBM2101-MRI) 
-**Enlace Open in Colab:** https://colab.research.google.com/github/constanzamontti/IBM2101-MRI/blob/entrega-final/main.ipynb 
-**Versión de publicación:** `entrega-final`.  
-**Validación completa en una sesión nueva de Google Colab:** PENDIENTE.
+**Repositorio público:** [GitHub](https://github.com/constanzamontti/IBM2101-MRI)
+
+**Versión de publicación:** `entrega-final`
+
 
 ## Ejecución
 
