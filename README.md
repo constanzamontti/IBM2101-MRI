@@ -97,11 +97,23 @@ El método se desarrolla en el notebook. Para la lectura de los datos se utiliza
 
 La implementación de FISTA se basa en Beck y Teboulle (2009), [DOI: 10.1137/080716542](https://doi.org/10.1137/080716542). Se utilizó Codex como apoyo para la adaptación, revisión y documentación del código.
 
+
 ## Correspondencia de resultados
 
-La numeración definitiva de las figuras y tablas del informe permanece pendiente. La siguiente tabla identifica cada resultado por su contenido, la sección del notebook que lo genera y su archivo de salida.
+La siguiente tabla relaciona las figuras y tablas del informe con las secciones de `main.ipynb` que las generan y sus respectivos archivos de salida.
 
-Todas las rutas son relativas a la raíz del repositorio. `<serie>` corresponde a `fs_0009_1_5T` o `fs_0007_1_5T`.
+| Resultado del informe | Sección de `main.ipynb` | Archivo de salida |
+| --- | --- | --- |
+| Tabla 1. PSNR y SSIM de los cuatro escenarios experimentales | 25 | `outputs/comparacion/metricas.csv`, `outputs/comparacion/metricas.md` |
+| Figura 1. Comparación de fotogramas de eje corto | 25 | `outputs/comparacion/fs_0009_1_5T/comparacion_R2_R4.png` |
+| Figura 2. Perfiles espacio-temporales de eje corto | 25 | `outputs/comparacion/fs_0009_1_5T/perfiles_R2_R4.png` |
+| Figura 3. Mapas de error de ambas series con escala común | 26 | `outputs/comparacion/fs_0009_1_5T/errores_R2_R4.png`, `outputs/comparacion/fs_0007_1_5T/errores_R2_R4.png` |
+| Figura 4 (Anexo A). Comparación de fotogramas de eje largo | 25 | `outputs/comparacion/fs_0007_1_5T/comparacion_R2_R4.png` |
+| Figura 5 (Anexo A). Perfiles espacio-temporales de eje largo | 25 | `outputs/comparacion/fs_0007_1_5T/perfiles_R2_R4.png` |
+
+### Resultados complementarios del notebook
+
+El notebook también genera las siguientes visualizaciones y resultados intermedios, que permiten examinar las distintas etapas de la reconstrucción.
 
 | Resultado | Sección de `main.ipynb` | Archivo de salida |
 | --- | --- | --- |
@@ -115,10 +127,11 @@ Todas las rutas son relativas a la raíz del repositorio. `<serie>` corresponde 
 | Perfiles espacio-temporales del caso inicial | 22 | `outputs/figuras/perfiles_R2.png` |
 | Cines de zero-filling fijo y variable | 23 | `outputs/cines/zero_filling_fijo.html`, `outputs/cines/zero_filling_variable.html` |
 | Cines de CS fijo y variable | 23 | `outputs/cines/cs_fista_fijo.html`, `outputs/cines/cs_fista_variable.html` |
-| Tabla de métricas de los cuatro escenarios experimentales | 25 | `outputs/comparacion/metricas.csv`, `outputs/comparacion/metricas.md` |
-| Comparaciones de ambas aceleraciones | 25 | `outputs/comparacion/<serie>/comparacion_R2_R4.png` |
-| Perfiles espacio-temporales de ambas aceleraciones | 25 | `outputs/comparacion/<serie>/perfiles_R2_R4.png` |
-| Mapas de error con escala común | 26 | `outputs/comparacion/<serie>/errores_R2_R4.png` |
 
-La verificación de Fourier se registra en `outputs/stage1/verificacion_etapa1.json`. Los parámetros e historiales de FISTA se guardan en `outputs/comparacion/<serie>/R2/parametros.json` y `outputs/comparacion/<serie>/R4/parametros.json`. La escala compartida de error se registra en `outputs/comparacion/escala_error.json`.
+### Verificaciones y parámetros
 
+Todas las rutas son relativas a la raíz del repositorio. `<serie>` corresponde a `fs_0009_1_5T` o `fs_0007_1_5T`.
+
+- Verificación de Fourier: `outputs/stage1/verificacion_etapa1.json`.
+- Parámetros e historiales de FISTA: `outputs/comparacion/<serie>/R2/parametros.json` y `outputs/comparacion/<serie>/R4/parametros.json`.
+- Escala compartida de los mapas de error: `outputs/comparacion/escala_error.json`.
