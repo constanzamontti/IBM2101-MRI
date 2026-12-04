@@ -14,7 +14,7 @@ Se comparan máscaras cartesianas fijas y variables en el tiempo mediante recons
 
 ## Ejecución
 
-Se ejecuta `main.ipynb` desde el inicio mediante **Entorno de ejecución → Ejecutar todas / Runtime → Run all**, en un entorno gratuito de Google Colab con CPU. Una ejecución local completa tomó aproximadamente 15 minutos; se estima un tiempo de 15–20 minutos, más la descarga inicial, sujeto al equipo disponible.
+Se ejecuta `main.ipynb` desde el inicio mediante **Entorno de ejecución → Ejecutar todas / Runtime → Run all**, en Google Colab con CPU. Una ejecución local completa toma aproximadamente 18 minutos, se estima un tiempo de 15–20 minutos, más la descarga inicial, sujeto al equipo.
 
 La celda de configuración prepara las rutas automáticamente. Cuando se complete el campo `REPOSITORIO_GITHUB` con la URL pública real, la ejecución en Colab clonará la versión `entrega-final` y comprobará su revisión. El enlace de Colab se construye a partir de esa URL y de `main.ipynb`. Hasta la publicación, los campos permanecen identificados como pendientes; el notebook conserva la descarga directa de los datos de OCMR.
 
