@@ -5,10 +5,10 @@ Saba Gacitúa Vergara, Constanza Montti Alvear y Catalina Rivas Barraza.
 
 Se comparan máscaras cartesianas fijas y variables en el tiempo mediante reconstrucción adjunta (zero-filling) y Compressed Sensing con FISTA y Fourier temporal. Se utilizan dos series de OCMR y factores de aceleración R = 2 y R = 4.
 
-![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/constanzamontti/IBM2101-MRI/blob/entrega-final/main.ipynb)
 
-**Repositorio público:** PENDIENTE.  
-**Enlace Open in Colab:** PENDIENTE de la URL real del repositorio.  
+**Repositorio público:** (https://github.com/constanzamontti/IBM2101-MRI) 
+**Enlace Open in Colab:** https://colab.research.google.com/github/constanzamontti/IBM2101-MRI/blob/entrega-final/main.ipynb 
 **Versión de publicación:** `entrega-final`.  
 **Validación completa en una sesión nueva de Google Colab:** PENDIENTE.
 
